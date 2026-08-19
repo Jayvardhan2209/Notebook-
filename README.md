@@ -1,4 +1,4 @@
-# 📓 iNotebook
+# 📓 Notebook
 
 A full-stack **MERN Notebook Application** that allows users to securely create, manage, update, and delete their personal notes.
 
