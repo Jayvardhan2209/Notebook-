@@ -1,0 +1,10 @@
+.note-card {
+    transition: transform 0.6s ease, box-shadow 0.3s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(207, 205, 205, 0.5);
+    background-color: black;
+    color: rgb(255, 252, 252);
+}
